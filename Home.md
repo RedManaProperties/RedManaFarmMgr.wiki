@@ -3,7 +3,7 @@ This is a basic overview of the Red Mana Farm Manager Android App
 The app will allow farmers to track field, crop, irrigation status. This app will not track livestock, only crops.
 
 * Irrigation Tracking
- ** Location
+ 1. Location
  ** Capacity
  ** Status
 * Field Management
