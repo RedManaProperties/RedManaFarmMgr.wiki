@@ -23,3 +23,4 @@ The app will allow farmers to track field, crop, irrigation status. This app wil
 * Config
  1. Switch between imperial and metric
  1. Date/time format
+![Main Menu Screenshot](https://raw.githubusercontent.com/RedManaProperties/RedManaFarmMgr/main/Screenshots/mainmenu.jpg)
