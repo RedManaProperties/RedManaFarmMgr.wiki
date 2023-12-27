@@ -7,19 +7,19 @@ The app will allow farmers to track field, crop, irrigation status. This app wil
  1. Capacity
  1. Status
 * Field Management
- ** Link to irrigation
- ** Link to crops
- ** Field soil health (moisture/ph/nutrients)
+ 1. Link to irrigation
+ 1. Link to crops
+ 1. Field soil health (moisture/ph/nutrients)
 * Crop Management
- ** Tracking of planting date, count
- ** Tracking of harvest date, count
- ** Link to field status
- ** Link to inventory
+ 1. Tracking of planting date, count
+ 1. Tracking of harvest date, count
+ 1. Link to field status
+ 1. Link to inventory
 * Inventory Management
- ** Seeds on hand
- ** Other supplies (i.e. building materials)
+ 1. Seeds on hand
+ 1. Other supplies (i.e. building materials)
 * Task Management
- ** Task creation and tracking
+ 1. Task creation and tracking
 * Config
- ** Switch between imperial and metric
- ** Date/time format
+ 1. Switch between imperial and metric
+ 1. Date/time format
