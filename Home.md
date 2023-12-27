@@ -4,8 +4,8 @@ The app will allow farmers to track field, crop, irrigation status. This app wil
 
 * Irrigation Tracking
  1. Location
- ** Capacity
- ** Status
+ 1. Capacity
+ 1. Status
 * Field Management
  ** Link to irrigation
  ** Link to crops
